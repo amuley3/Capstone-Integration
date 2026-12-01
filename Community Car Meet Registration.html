@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Inclusive Form Flow</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="page-header">
+            <p class="eyebrow">Community Event Registration</p>
+            <h1>Community Car Meet Registration</h1>
+            <p class="lede">
+                This form is for people who want to attend the Community Car Meet. It lets you register your interest, choose how you will
+                attend, and share information about your car if you want to display it. The form takes about 3 minutes to complete. 
+                After submission, an event organizer would review your registration and provide more information about the event.
+            </p>
+        </header>
+        <main>
+            <section class="card" id="expectations">
+                <h2>F1 · Purpose and Expectations</h2>
+                <h3>Welcome to the Community Car Meet</h3>
+                
+                <p>
+                    This form is for people who want to attend our
+                    community car meet. You can come to look at cars,
+                    meet other car fans, or display your own car.
+                </p>
+
+                <h3>Before you start</h3>
+                <ul>
+                    <li>The form takes about 3 minutes to complete.</li>
+                    <li>Fields marked Required must be completed.</li>
+                    <li>Fields without Required are optional.</li>
+                    <li>If this form was real, the organizer would review your registration and provide more event information.</li>
+                </ul>
+
+                <p class="help">If you make a mistake, follow the browser's error message, correct the field, and try again.</p>
+
+                <div class="notice">
+                    <h3>Privacy Notice</h3>
+                    <p>
+                        This is a school project and is not connected to
+                        a real car event. Use fictional information only.
+                        The form is not intended to collect or store real
+                        personal information.
+                    </p>
+                </div>
+            </section>
+            <form action="" method="get">
+                <fieldset>
+                    <legend>F3 · Contact information</legend>
+                    <p class="help">Fill in the required information to register your interest in the Community Car Meet.</p>
+                    <ul>
+                        <li>Enter your name, a valid email address, and choose how you will attend.</li>
+                        <li>If you provide a car year, enter a whole number between 1900 and 2027.</li>
+                    </ul>
+                    <div class="field">
+                        <label for="name">Name (required)</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required>
+                        <p class="help">Example: Sam Jason</p>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address (required)</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
+                        <p class="help">Example: sam.jason@example.com</p>
+                    </div>
+
+                    <div class="field">
+                        <label for="attendance">How will you attend? (Required)</label>
+                        <select id="attendance" name="attendance" required>
+                            <option value="">Choose an option</option>
+                            <option value="visitor">As a visitor</option>
+                            <option value="display">Displaying my car</option>
+                            <option value="both">Both</option>
+                        </select>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>F3 · Car Information</legend>
+                    <p class="help">These fields are optional if you are not displaying a car.</p>
+                    <p><strong>Would you like to display a car? (Optional)</strong></p>
+                    <label class="choice">
+                        <input type="radio" name="display_car" value="yes"> Yes, I want to display my car.</label>
+                        <label class="choice"><input type="radio" name="display_car" value="no"> No, I am just attending.</label>
+                    <div class="field">
+                        <label for="car_make">Car Make (optional)</label>
+                        <input id="car_make" name="car_make" type="text">
+                        <p class="help">Example: Kia</p>
+
+                    </div>
+                    <div class="field">
+                        <label for="car_model">Car Model (optional)</label>
+                        <input id="car_model" name="car_model" type="text">
+                        <p class="help">Example: Stinger</p>
+                    </div>
+                    <div class="field">
+                        <label for="car_year">Car Year (optional)</label>
+                        <input id="car_year" name="car_year" type="number" min="1900" max="2027" step="1">
+                        <p class="help">Example: 2020</p>
+                    </div>
+
+                    <div class="field">
+                        <label for="car_notes">Tell us about your car (Optional)</label>
+                        <textarea id="car_notes" name="car_notes" rows="4" maxlength="250" aria-describedby="car-notes-help"></textarea>
+                        <p class="help" id="car-notes-help">
+                        Maximum 250 characters. Do not include private information.
+                        </p>
+                    </div>
+                    <label class="choice">
+                        <input type="checkbox" name="future_events" value="yes">
+                        I am interested in future car events.
+                    </label>
+                </fieldset>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+                
+                <section id="states">
+                    <h2>F5 · State and Recovery Specimen</h2>
+                    <p>These examples show the different states a form field can have. They are separate from the main registration form.</p>
+                    
+                    <h3>1. Default State</h3>
+                    <div class="field">
+                        <label for="default-example">Car Model (optional)</label>
+                        <input id="default-example" type="text" placeholder="Example: Stinger">
+                        <p class="help">This field is empty and ready for input.</p>
+                    </div>
+
+                    <h3>2. Focus State</h3>
+                    <div class="field">
+                        <label for="focus-example">Car Make</label>
+                        <input id="focus-example" type="text"
+                               value="Kia">
+                        <p class="help"> Press Tab to move between fields. The selected field should have a visible outline.</p>
+                    </div>
+
+                    <h3>3. Required State</h3>
+                    <div class="field">
+                        <label for="required-example">Name (required)</label>
+                        <input id="required-example" type="text" required>
+                        <p class="help">This field must be completed before submitting.</p>
+                    </div>
+
+                    <h3>4. Valid State</h3>
+                    <div class="field">
+                        <label for="valid-example">Email address</label>
+                        <input id="valid-example" type="email" value="sam.jason@example.com">
+                        <p class="help"> This is an example of a correctly formatted email address.</p>
+                    </div>
+
+                    <h3>5. Invalid State</h3>
+                    <div class="field field-error">
+                        <label for="invalid-example">Email address</label>
+                        <input id="invalid-example" type="email" value="sam.example" aria-invalid="true" aria-describedby="invalid-message invalid-recovery">
+                        <p class="error-text" id="invalid-message"> Error: Enter a complete email address,such as sam.jason@example.com.</p>
+                        <p class="help" id="invalid-recovery">To fix this error, enter the missing @ symbol and the rest of the email address.</p>
+                    </div>
+
+                    <h3>6. Disabled State</h3>
+                    <div class="field">
+                        <label for="disabled-example">Organizer Reference</label>
+                        <input id="disabled-example" type="text" value="Not available" disabled> 
+                        <p class="help">This field is disabled and cannot be edited.</p>
+                    </div>
+
+                    <h3>7. Static Server-Returned Error</h3>
+                    <div class="error-summary">
+                        <h3>There is a problem with the fictional submission</h3>
+                        <p><a href="#server-email">Email address needs attention</a></p>
+                    </div>
+
+                    <div class="field field-error">
+                        <label for="server-email">Email address</label>
+                        <input id="server-email" type="email" value="sam.example" aria-invalid="true" aria-describedby="server-error-message server-error-help">
+                        <p class="error-text" id="server-error-message"> Error: Enter an email address in the format name@example.com.</p>
+                        <p class="help" id="server-error-help"> Recovery: Correct the email address and try again.</p>
+                    </div>
+                    <button type="button" disabled>Registration unavailable</button>
+
+                </section>
+                <section id="documentation">
+                    <h2>F2 and F6 · Planning and Evidence</h2>
+                    <p>My field inventory is attached below, and my state matrix, fictional test-data list, completed test record, and AI disclosure
+                       is in a word document that is in the zip file I submitted.
+                    </p>
+                    <ul>
+                        <li><a href="field-inventory-template.html">Field Inventory</a></li>
+                    </ul>
+                </section>
+            </main>
+        </body>
+        </html>
