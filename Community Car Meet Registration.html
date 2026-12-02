@@ -7,6 +7,27 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+        <header class="site-header"> 
+            <a class="brand" href="index.html">AutoWorld</a>
+            <nav aria-label="Primary navigation">
+                <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden> Menu</button>
+                <ul class="nav-list" id="primary-nav">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="Automotive Feature Story.html">Automotive Feature Story</a>
+                    </li>
+                    <li>
+                        <a href="Community Car Meet Registration.html" aria-current="page"> Community Car Meet Registration</a>
+                    </li>
+                    <li>
+                        <a href="support.html">Get Support</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
         <header class="page-header">
             <p class="eyebrow">Community Event Registration</p>
             <h1>Community Car Meet Registration</h1>
@@ -16,10 +37,9 @@
                 After submission, an event organizer would review your registration and provide more information about the event.
             </p>
         </header>
-        <main>
+        <main id="main">
             <section class="card" id="expectations">
-                <h2>F1 · Purpose and Expectations</h2>
-                <h3>Welcome to the Community Car Meet</h3>
+                <h2>Welcome to the Community Car Meet</h2>
                 
                 <p>
                     This form is for people who want to attend our
@@ -49,7 +69,7 @@
             </section>
             <form action="" method="get">
                 <fieldset>
-                    <legend>F3 · Contact information</legend>
+                    <legend>Contact information</legend>
                     <p class="help">Fill in the required information to register your interest in the Community Car Meet.</p>
                     <ul>
                         <li>Enter your name, a valid email address, and choose how you will attend.</li>
@@ -77,7 +97,7 @@
                     </div>
                 </fieldset>
                 <fieldset>
-                    <legend>F3 · Car Information</legend>
+                    <legend>Car Information</legend>
                     <p class="help">These fields are optional if you are not displaying a car.</p>
                     <p><strong>Would you like to display a car? (Optional)</strong></p>
                     <label class="choice">
@@ -118,7 +138,6 @@
             </form>
                 
                 <section id="states">
-                    <h2>F5 · State and Recovery Specimen</h2>
                     <p>These examples show the different states a form field can have. They are separate from the main registration form.</p>
                     
                     <h3>1. Default State</h3>
@@ -180,15 +199,9 @@
                     <button type="button" disabled>Registration unavailable</button>
 
                 </section>
-                <section id="documentation">
-                    <h2>F2 and F6 · Planning and Evidence</h2>
-                    <p>My field inventory is attached below, and my state matrix, fictional test-data list, completed test record, and AI disclosure
-                       is in a word document that is in the zip file I submitted.
-                    </p>
-                    <ul>
-                        <li><a href="field-inventory-template.html">Field Inventory</a></li>
-                    </ul>
-                </section>
             </main>
+            <footer>
+                <p>&copy; 2026 AutoWorld</p>
+            </footer>
         </body>
         </html>
