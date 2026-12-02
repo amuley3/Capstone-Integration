@@ -540,14 +540,6 @@ tbody th {
         margin-left: -4rem;
     }
 
-    @supports (shape-outside: circle(50%)) {
-        .shape-portrait {
-            float: left;
-            shape-outside: circle(50%);
-            shape-margin: 1rem;
-        }
-    }
-
     @supports (clip-path: polygon(0 0)) {
         .feature-figure img {
             clip-path: polygon(
