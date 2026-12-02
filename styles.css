@@ -417,6 +417,43 @@ button:disabled {
     font-weight: 700;
 }
 
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 5px;
+    background: transparent;
+}
+
+caption {
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    text-align: left;
+    background: var(--color-main);
+}
+
+thead th {
+    background: var(--brand);
+    color: white;
+}
+
+tbody th {
+    background: var(--color-background);
+}
+
 @media (min-width: 64rem) {
 
     .site-header {
