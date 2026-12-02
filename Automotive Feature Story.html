@@ -5,10 +5,43 @@
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <title>Driven by Innovation | The Evolution of Cars</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="navigation.js" defer></script>
     </head>
     <body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+        
+        <header class="site-header">
+            <a class="brand" href="index.html">AutoWorld</a>
+            <nav aria-label="Primary navigation">
+                <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+                <ul class="nav-list" id="primary-nav">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="visit.html#cars">Explore Cars</a>
+                    </li>
+                    <li>
+                        <a href="Automotive Feature Story.html" aria-current="page">
+                            Automotive Feature Story
+                        </a>
+                    </li>
+                    <li>
+                        <a href="Community Car Meet Registration.html">
+                            Community Car Meet Registration
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#about">About Us</a>
+                    </li>
+                    <li>
+                        <a href="support.html">Get Support</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
         <header class="feature-header">
-            <p class="eyebrow">L1 · Automotive Feature Story</p>
+            <p class="eyebrow">Automotive Feature Story</p>
             <h1>Driven by Innovation: The Evolution of Cars</h1>
             <p class="lede">
                 Cars have changed a lot over the years. From the first automobiles to today's electric vehicles, 
@@ -16,7 +49,7 @@
             </p>
             <span class="issue-badge">Automotive Edition</span>
         </header>
-        <main>
+        <main id="main">
             <aside class="story-guide">
                 <h2>In this story</h2>
                 <a href="#history">History of Cars</a>
@@ -26,9 +59,8 @@
                 <a href="#future">The Future</a>
             </aside>
             <article>
-                <h2>L2-L3 · Flow and Positioned Relationships</h2>
                 <section id="history">
-                    <p class="section-label">01 · The Beginning</p>
+                    <p class="section-label">The Beginning</p>
                     <h2>How It All Started</h2>
                     <figure class="feature-figure">
                         <img src="feature-car.jpg" alt="A modern sports car photographed" width="1000" height="700">
@@ -66,7 +98,7 @@
                 </section>
 
                 <section id="design">
-                    <p class="section-label">02 · Appearance and Style</p>
+                    <p class="section-label">Appearance and Style</p>
                     <h2>How Car Design Has Changed</h2>
                     
                     <p>
@@ -101,7 +133,7 @@
                 </section>
 
                 <section id="performance">
-                    <p class="section-label">03 · Power and Engineering</p>
+                    <p class="section-label">Power and Engineering</p>
                     <h2>Performance and What Is Under the Hood</h2>
 
                     <p>
@@ -124,7 +156,7 @@
                 </section>
 
                 <section id="technology">
-                    <p class="section-label">04 · Modern Innovation</p>
+                    <p class="section-label">Modern Innovation</p>
                     <h2>Technology Is Changing the Driving Experience</h2>
 
                     <figure class="feature-figure">
@@ -164,8 +196,7 @@
                 </section>
 
                 <section id="future">
-                    <h2>L4-L5 · Layers, Shapes, and Fallback</h2>
-                    <p class="section-label">05 · Looking Ahead</p>
+                    <p class="section-label">Looking Ahead</p>
                     <h2>What Could the Future of Cars Look Like?</h2>
 
                     <img class="shape-portrait"
@@ -202,20 +233,9 @@
                     </p>
                 </section>
             </article>
-            <section class="documentation">
-                <h2>L6 · Documentation and Testing</h2>
-                
-                <ul>
-                    <li>
-                        <a href="composition-plan.html">
-                            View Composition Plan
-                        </a>
-                    </li>
-                </ul>
-
-                <p>The rest of the testing and documentation are in a word document I attached in a zip folder with this assignment.</p>
-
-            </section>
         </main>
+        <footer>
+            <p>&copy; 2026 AutoWorld</p>
+        </footer>
     </body>
     </html>
