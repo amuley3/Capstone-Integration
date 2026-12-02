@@ -195,6 +195,11 @@ a:hover {
     padding: clamp(2rem, 6vw, 5rem);
     background: var(--color-pop-out);
     color: var(--color-text-secondary);
+    text-align: center;
+}
+
+.page-header p {
+    margin-inline: auto;
 }
 
 .eyebrow {
@@ -225,9 +230,9 @@ footer {
 
 main {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
     min-height: 55vh;
-    max-width: 72rem;
     padding: var(--medium-spacing);
 }
 
@@ -454,6 +459,29 @@ tbody th {
     background: var(--color-background);
 }
 
+.feature-page main {
+    grid-template-columns: 14rem minmax(0, 1fr);
+}
+
+.feature-page .story-guide {
+    align-self: start;
+    position: sticky;
+    top: 1rem;
+    padding: 1rem;
+    background: var(--color-main);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.feature-page .story-guide h2 {
+    font-size: 1.4rem;
+    margin-top: 0;
+}
+
+.feature-page .story-guide a {
+    display: block;
+    padding: .6rem;
+}
 
 @media (min-width: 64rem) {
 
@@ -479,11 +507,26 @@ tbody th {
     }
 }
 
-@media (min-width: 52rem) {
+@media (max-width: 51.99rem) {
 
-    main {
-        grid-template-columns: 14rem minmax(0, 1fr);
+    .feature-page main {
+        grid-template-columns: 1fr;
     }
+
+    .feature-page .story-guide {
+        position: static;
+    }
+
+    .feature-page .pull-quote {
+        margin-left: 0;
+    }
+
+    .feature-page .shape-portrait {
+        width: min(45%, 12rem);
+    }
+}
+
+@media (min-width: 52rem) {
 
     .story-guide {
         position: sticky;
