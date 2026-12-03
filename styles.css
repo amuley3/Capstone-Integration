@@ -483,6 +483,60 @@ tbody th {
     padding: .6rem;
 }
 
+#vector-story {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-background);
+}
+
+.story-graphic {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.graphic-surface {
+    fill: var(--color-background);
+}
+
+.graphic-primary {
+    fill: var(--brand);
+}
+
+.graphic-accent {
+    fill: var(--accent);
+}
+
+.graphic-line {
+    stroke: var(--color-secondary);
+    stroke-width: 10;
+}
+
+.svg-white {
+    fill: var(--color-text-secondary);
+    text-anchor: middle;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: var(--font-display);
+}
+
+.svg-dark {
+    fill: var(--color-text);
+    text-anchor: middle;
+    font-size: 16px;
+    font-family: var(--font-display);
+}
+
+.svg-heading {
+    text-anchor: start;
+    font-size: 20px;
+}
+
+.source-note {
+    color: var(--color-secondary);
+    font-size: 0.9rem;
+}
+
 @media (min-width: 64rem) {
 
     .site-header {
