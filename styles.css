@@ -596,12 +596,7 @@ tbody th {
 
     @supports (clip-path: polygon(0 0)) {
         .feature-figure img {
-            clip-path: polygon(
-                0 0,
-                100% 5%,
-                94% 100%,
-                6% 94%
-            );
+            clip-path: polygon(0 0, 100% 5%, 94% 100%, 6% 94%);
         }
     }
 }
