@@ -580,6 +580,35 @@ tbody th {
     margin-right: auto;
 }
 
+.support-page {
+    text-align: center;
+}
+
+.support-page .nav-list {
+    justify-content: center;
+    align-items: center;
+}
+
+.support-page main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.support-page main p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.support-page footer {
+    text-align: center;
+}
+
+.support-page footer p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
 @media (min-width: 64rem) {
 
     .site-header {
