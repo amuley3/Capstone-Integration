@@ -246,6 +246,12 @@ article section {
     scroll-margin-block-start: 6rem;
 }
 
+article img:not(.shape-portrait) {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 section,
 form {
     margin-block: var(--large-spacing);
@@ -295,9 +301,12 @@ form {
 }
 
 .shape-portrait {
+    float: left;
     width: min(45%, 20rem);
+    height: auto;
     margin: 0 1rem 1rem 0;
     border-radius: 50%;
+    object-fit: cover;
 }
 
 .pull-quote {
@@ -535,6 +544,40 @@ tbody th {
 .source-note {
     color: var(--color-secondary);
     font-size: 0.9rem;
+}
+
+.home-page {
+    text-align: center;
+}
+
+.home-page .nav-list {
+    justify-content: center;
+    align-items: center;
+}
+
+.home-page main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.home-page main p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-page main img {
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.home-page footer {
+    text-align: center;
+}
+
+.home-page footer p {
+    margin-left: auto;
+    margin-right: auto;
 }
 
 @media (min-width: 64rem) {
