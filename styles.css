@@ -546,22 +546,26 @@ tbody th {
     font-size: 0.9rem;
 }
 
-.home-page {
+.home-page,
+.support-page {
     text-align: center;
 }
 
-.home-page .nav-list {
+.home-page .nav-list,
+.support-page .nav-list {
     justify-content: center;
     align-items: center;
 }
 
-.home-page main {
+.home-page main,
+.support-page main {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.home-page main p {
+.home-page main p,
+.support-page main p {
     margin-left: auto;
     margin-right: auto;
 }
@@ -571,39 +575,12 @@ tbody th {
     margin: 0 auto 15px;
 }
 
-.home-page footer {
-    text-align: center;
-}
-
-.home-page footer p {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.support-page {
-    text-align: center;
-}
-
-.support-page .nav-list {
-    justify-content: center;
-    align-items: center;
-}
-
-.support-page main {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.support-page main p {
-    margin-left: auto;
-    margin-right: auto;
-}
-
+.home-page footer,
 .support-page footer {
     text-align: center;
 }
 
+.home-page footer p,
 .support-page footer p {
     margin-left: auto;
     margin-right: auto;
